@@ -561,6 +561,40 @@
                         </form>
                     </div>
                 </div>
+
+                <!-- Interactive Google Map Location Card -->
+                <div class="mt-8 lg:mt-10 bg-white rounded-3xl p-4 sm:p-6 shadow-sm border border-slate-200/80 reveal">
+                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 px-1">
+                        <div class="flex items-center gap-2.5">
+                            <span class="w-10 h-10 rounded-xl bg-maroon-50 text-maroon flex items-center justify-center shrink-0">
+                                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </span>
+                            <div>
+                                <h3 class="font-serif font-bold text-base sm:text-lg text-maroon" data-i18n="map_title">Find Us on Google Maps</h3>
+                                <p class="text-xs sm:text-sm text-slate-500" data-i18n="val_address">No. 142, Vidyaloka Mawatha, Galle, Sri Lanka</p>
+                            </div>
+                        </div>
+                        <a href="https://www.google.com/maps/search/?api=1&query=Vidyaloka+College+Galle+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 min-h-[44px] px-5 py-2.5 rounded-xl bg-maroon hover:bg-maroon-rich text-white text-xs sm:text-sm font-semibold shadow-sm transition-colors duration-200 shrink-0">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
+                            </svg>
+                            <span data-i18n="map_open_btn">Open in Google Maps</span>
+                        </a>
+                    </div>
+                    <div class="w-full h-64 sm:h-80 lg:h-96 rounded-2xl overflow-hidden border border-slate-200 bg-slate-100">
+                        <iframe
+                            title="Vidyaloka National College Location on Google Maps"
+                            src="https://maps.google.com/maps?q=Vidyaloka+College,+Galle,+Sri+Lanka&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                            class="w-full h-full border-0"
+                            allowfullscreen=""
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
             </div>
         </section>
     </main>
@@ -812,6 +846,8 @@
                 form_submit: "Send Inquiry",
                 form_success_title: "Thank you! Your inquiry has been sent.",
                 form_success_body: "The Vidyaloka National College office has received your message and will contact you shortly.",
+                map_title: "Find Us on Google Maps",
+                map_open_btn: "Open in Google Maps",
 
                 footer_desc: "Dedicated to shaping generations of knowledgeable, ethical, and compassionate Sri Lankan youth since 1961.",
                 footer_links_title: "Quick Links",
@@ -948,6 +984,8 @@
                 form_submit: "පණිවිඩය යවන්න",
                 form_success_title: "ස්තූතියි! ඔබගේ පණිවිඩය සාර්ථකව යොමු කෙරිණි.",
                 form_success_body: "විද්‍යාලෝක ජාතික පාසල් කාර්යාලයට ඔබගේ විමසීම ලැබී ඇති අතර, අපි ඉක්මනින් ඔබ හා සම්බන්ධ වන්නෙමු.",
+                map_title: "ගූගල් සිතියමේ අපගේ පිහිටීම",
+                map_open_btn: "ගූගල් සිතියමේ බලන්න",
 
                 footer_desc: "1961 වසරේ සිට දැනුමෙන්, සදාචාරයෙන් සහ කරුණාවෙන් පිරි ශ්‍රී ලාංකික තරුණ පරපුරක් බිහි කිරීමට කැපවී සිටිමු.",
                 footer_links_title: "ඉක්මන් සබැඳි",
